@@ -14,6 +14,8 @@
 [![Socket Badge](https://badge.socket.dev/npm/package/apix402data-mcp)](https://socket.dev/npm/package/apix402data-mcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/CoachyBit/apix402data-mcp/badge)](https://glama.ai/mcp/servers/CoachyBit/apix402data-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-coachybit-apix402data-mcp-b376308d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-coachybit-apix402data-mcp-b376308d)
+
 
 **Website:** [https://apix402data.com](https://apix402data.com) &nbsp;·&nbsp; **Developers & Tier Plans:** [https://apix402data.com/developers](https://apix402data.com/developers) &nbsp;·&nbsp; **Observatory & Attack Sim:** [https://apix402data.com/observatory](https://apix402data.com/observatory) &nbsp;·&nbsp; **Veto402:** [https://apix402data.com/veto402](https://apix402data.com/veto402) &nbsp;·&nbsp; **API Catalog:** [https://apix402data.com/endpoints](https://apix402data.com/endpoints) &nbsp;·&nbsp; **Rug Radar:** [https://apix402data.com/rug-radar](https://apix402data.com/rug-radar) &nbsp;·&nbsp; **Seller Directory:** [https://apix402data.com/directory](https://apix402data.com/directory) &nbsp;·&nbsp; **Telegram Feed:** [t.me/x402pilot_news](https://t.me/x402pilot_news) &nbsp;·&nbsp; **MCP Endpoint:** `https://apix402data.com/mcp` &nbsp;·&nbsp; **JWKS:** [`/.well-known/x402pilot-jwks.json`](https://apix402data.com/.well-known/x402pilot-jwks.json)
 
